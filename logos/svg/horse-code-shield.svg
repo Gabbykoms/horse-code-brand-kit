@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title">
+  <title id="title">HORSE_CODE shield mark</title>
+  <defs><style>.g{fill:none;stroke:#C6A15B;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}.f{fill:none;stroke:#C6A15B;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+  <path class="g" d="M390 122 L350 70 L425 94 L500 25 L575 94 L650 70 L610 122 Z"/>
+  <path class="f" d="M370 142 Q500 170 630 142"/>
+  <path class="g" d="M190 185 Q500 145 810 185 L810 550 Q810 760 500 915 Q190 760 190 550 Z"/>
+  <path class="f" d="M220 210 Q500 176 780 210 L780 548 Q780 730 500 875 Q220 730 220 548 Z"/>
+  <path class="g" d="M345 650 Q328 548 380 445 Q420 370 495 315 Q525 286 548 250 Q548 285 575 302 Q625 334 650 400 Q665 445 710 485 Q730 505 740 530 Q710 545 680 525 Q650 505 630 470 Q615 442 614 425 Q585 454 545 464 Q520 470 500 463 Q480 510 482 558 Q483 610 515 650"/>
+  <path class="f" d="M540 260 Q490 285 455 335 Q418 377 370 405 Q404 397 438 404 Q390 440 365 485 Q407 462 447 465 Q410 510 405 552 Q444 515 480 520 M580 310 Q610 290 632 288 Q620 312 603 326 M650 400 Q675 393 695 407 M708 485 Q680 475 660 452"/>
+  <path class="g" d="M500 650 Q570 615 640 635 Q690 650 730 682"/>
+  <path class="f" d="M290 615 Q390 575 500 640 M340 685 Q450 645 565 673 Q640 692 705 720"/>
+  <path class="g" d="M430 770 L400 795 L430 820 M570 770 L600 795 L570 820 M520 758 L480 832"/>
+</svg>
